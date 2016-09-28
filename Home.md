@@ -5,4 +5,4 @@
 * [Social menu](https://github.com/artem-solovev/artfolio/wiki/Social-menu)
 * Header image
 * Header icon
-* Special recent posts widget
+* [Special recent posts widget](https://github.com/artem-solovev/artfolio/wiki/Special-recent-posts-widget)
