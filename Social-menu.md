@@ -20,7 +20,7 @@
 * linkedin
 * mixcloud
 * ok
-* pinterest.com
+* pinterest
 * soundcloud
 * spotify
 * stackoverflow
