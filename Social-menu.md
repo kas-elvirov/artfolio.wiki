@@ -8,30 +8,30 @@
 
 
 ###Available icons
-* facebook
-* twitter
+* bitbucket
+* codepen
 * dribbble
-* google plus
-* pinterest.com
-* github
-* tumblr
-* youtube
+* facebook
 * flickr
-* vimeo
+* github
+* gitlab
+* google plus
 * instagram
 * linkedin
-* bitbucket
-* stumbleupon
-* trello
-* weibo
-* tripadvisor
-* stackoverflow
-* ok
-* codepen
-* gitlab
 * mixcloud
+* ok
+* pinterest.com
 * soundcloud
 * spotify
+* stackoverflow
+* stumbleupon
+* trello
+* tripadvisor
+* tumblr
+* twitter
+* vimeo
 * vk
+* weibo
 * wikipedia
 * yelp
+* youtube
