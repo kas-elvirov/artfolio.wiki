@@ -2,7 +2,7 @@
 
 ## Main features:
 * [Landing menu](https://github.com/artem-solovev/artfolio/wiki/Landing-menu)
-* Social menu
+* [Social menu](https://github.com/artem-solovev/artfolio/wiki/Social-menu)
 * Header image
 * Header icon
 * Special recent posts widget
