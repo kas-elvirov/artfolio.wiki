@@ -12,6 +12,6 @@
  * package.json
  * Gruntfile.js
 * Regenerate
- * `POT` files by **GRUNT** ( in commandline: `npm install` --> `grunt` )
+ * `POT` files by **GRUNT** ( in command line: `npm install` --> `grunt` )
  * `translations` by **[Loco translate](https://wordpress.org/plugins/loco-translate/)**
  * remove temporary files after the plug-in make its job
