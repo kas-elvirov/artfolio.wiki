@@ -11,4 +11,7 @@
  * CHANGELOG.md ( don't forget add new line to the list of the current version
  * package.json
  * Gruntfile.js
-* Regenerate `POT` files by **GRUNT**
+* Regenerate
+ * `POT` files by **GRUNT** ( in commandline: `npm install` --> `grunt` )
+ * `translations` by **[Loco translate](https://wordpress.org/plugins/loco-translate/)**
+ * remove temporary files after the plug-in make its job
