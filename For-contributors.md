@@ -5,7 +5,7 @@
 
 ***
 
-* Сhange the version number by following these rules in the next files
+* Сhange the version number by following [these](https://github.com/artem-solovev/artfolio/wiki/Rules-versioning) rules in the next files
  * styles.css
  * README.md
  * CHANGELOG.md ( don't forget add new line to the list of the current version
