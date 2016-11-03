@@ -7,6 +7,7 @@
 
 ***
 
+### After your contribution you should follow the next steps
 * Сhange the version number by following [these](https://github.com/artem-solovev/artfolio/wiki/Rules-versioning) rules in the next files
  * styles.css
  * README.md
