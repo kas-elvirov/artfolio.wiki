@@ -6,3 +6,6 @@
 * Header image
 * Header icon
 * [Special recent posts widget](https://github.com/artem-solovev/artfolio/wiki/Special-recent-posts-widget)
+
+## Additional information
+* [For contributors](https://github.com/artem-solovev/artfolio/wiki/For-contributors)
