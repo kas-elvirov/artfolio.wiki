@@ -5,5 +5,7 @@ We have a three-tier system versioning - [ x. x. x ]. Look at the [CHANGELOG](ht
 [ _. **x**. _ ] - Minor version: for adding new features  
 [ _. _. **x** ] - Patch version: for adding the hotfix  
 
+Zeroing the second and third discharge occurs after upgrading a major version
+
 
 Our motto: _Any changes MUST be released as a new version_.
