@@ -1,4 +1,4 @@
-# Motto: _Any changes MUST be released as a new version_.
+# Any changes MUST be released as a new version.
 
 ## Main rules
 * All **proposals** and **questions** shall take the form of an **[issue](https://github.com/artem-solovev/artfolio/issues/new)**
