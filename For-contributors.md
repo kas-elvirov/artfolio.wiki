@@ -1,3 +1,5 @@
+# Motto: _Any changes MUST be released as a new version_.
+
 ## Main rules
 * All **proposals** and **questions** shall take the form of an **[issue](https://github.com/artem-solovev/artfolio/issues/new)**
 * Follow **[WordPress Codex](https://codex.wordpress.org/Developer_Documentation)**
