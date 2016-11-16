@@ -7,11 +7,12 @@
 
 ## To do for the release of the new version
 * Сhange the version number by following [these](https://github.com/artem-solovev/artfolio/wiki/Rules-versioning) rules in the next files
- * styles.css
- * README.md
- * CHANGELOG.md ( don't forget add new line to the list of the current version )
- * package.json
- * Gruntfile.js
+ * `styles.css`
+ * `README.md`
+ * `CHANGELOG.md` ( don't forget add new line to the list of the current version )
+ * `package.json`
+ * `Gruntfile.js`
+ * `artfolio.pot`
 * Regenerate
  * `POT` files by **GRUNT** ( in command line: `npm install` --> `grunt` )
  * `translations` by **[Loco translate](https://wordpress.org/plugins/loco-translate/)**
